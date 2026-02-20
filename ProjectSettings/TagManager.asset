@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Ground
+  - Bullet
+  - enemyBullet
+  - Dead
+  - manager
+  - chooseGuns
+  - weapon
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - ground
+  - player
+  - enemy
+  - bullet
+  - mags
+  - throwable
+  - enemyBullet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: bg
+    uniqueID: 2854745019
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: ground
+    uniqueID: 1851545981
+    locked: 0
+  - name: player
+    uniqueID: 3734173169
+    locked: 0
+  - name: front
+    uniqueID: 245935409
+    locked: 0
+  - name: asd
+    uniqueID: 3037916091
+    locked: 0
+  - name: UI
+    uniqueID: 4062884169
+    locked: 0
